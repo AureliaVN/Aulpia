@@ -163,6 +163,40 @@
     </div>
   </section>
 
+  <style>
+    .temo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;align-items:start}
+    .temo__item{margin:0}
+    .temo__bubble{margin:0;padding:20px 24px;background:var(--miel-tint);border-radius:24px 24px 24px 6px;transform:rotate(-1.2deg)}
+    .temo__item:nth-child(2) .temo__bubble{border-radius:24px 24px 6px 24px;transform:rotate(1deg)}
+    .temo__item:nth-child(3) .temo__bubble{transform:rotate(-.6deg)}
+    .temo__bubble p{margin:0;color:var(--text-primary)}
+    .temo__item figcaption{margin:12px 0 0 18px;font-family:var(--font-accent);font-size:26px;line-height:1.1;color:var(--honey)}
+    .temo__item:nth-child(2) figcaption{text-align:right;margin:12px 18px 0 0}
+    @media (max-width:860px){.temo{grid-template-columns:1fr}}
+  </style>
+  <section class="section">
+    <div class="container reveal">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Témoignages</span>
+        <h2>Ils ont testé la gourde</h2>
+      </div>
+      <div class="temo">
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Championnats régionaux d'Occitanie de canicross&nbsp;: je lui ai donné la moitié 15&nbsp;min avant, l'autre moitié après. Avant, il n'a pas trop voulu la prendre, mais après, il l'a prise de lui-même&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>Mélanie</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;J'avais pris 4 gourdes au marché de Noël pour ma compète. Elle a tenu les 4&nbsp;km sans broncher, c'est qu'elle en avait sous le capot&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>@bob.le.roux</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Je lui ai donné en deux fois, après le pique-nique, pour attaquer la montée finale. J'ai l'impression que ça lui a remis un coup de boost. Je pense que déjà elle aime beaucoup et que ça lui fait du bien.&nbsp;»</p></blockquote>
+          <figcaption>Anne-Laure et Papetee</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--photo" id="precautions" style="background-image:linear-gradient(rgba(249,248,245,0.88),rgba(249,248,245,0.92)),url('../images/gourde-precautions.jpg');background-position:center 40%">
     <div class="callout reveal" style="max-width:840px;margin:0 auto">
       <span class="eyebrow">À savoir avant de donner</span>
@@ -199,7 +233,7 @@
   <section class="section section--miel where" id="boutiques-partenaires">
     <div class="container">
       <h2 style="margin:0 0 24px">Nos boutiques partenaires</h2>
-      <div class="shops" style="--n:6">
+      <div class="shops" style="--n:7">
         <div class="shops__track">
           <div class="shops__set">
             <a class="shop" href="https://www.barkette.co/" target="_blank" rel="noopener"><span class="shop__name">Dogstronomy</span><span class="shop__city">Lyon</span><span class="shop__logo"><img src="../images/shop-dogstronomy.jpg" alt="Logo Dogstronomy" width="150" height="100" loading="lazy"></span></a>
@@ -208,6 +242,7 @@
             <a class="shop" href="https://vetomouv.com/" target="_blank" rel="noopener"><span class="shop__name">VetoMouv</span><span class="shop__city">Toulouse</span><span class="shop__logo"><img src="../images/shop-vetomouv.jpg" alt="Logo VetoMouv" width="150" height="100" loading="lazy"></span></a>
             <a class="shop" href="https://toilettagerdv.com/animophelie74_web/fr/index.awp" target="_blank" rel="noopener"><span class="shop__name">Animophélie</span><span class="shop__city">Saint-Cergues</span><span class="shop__logo"><img src="../images/shop-animophelie.jpg" alt="Logo Animophélie" width="150" height="100" loading="lazy"></span></a>
             <a class="shop" href="https://www.patachiens.fr/" target="_blank" rel="noopener"><span class="shop__name">Pat' à Chiens</span><span class="shop__city">Messery</span><span class="shop__logo"><img src="../images/shop-pat-a-chiens.jpg" alt="Logo Pat' à Chiens" width="150" height="100" loading="lazy"></span></a>
+            <a class="shop" href="https://www.lazystore.fr/" target="_blank" rel="noopener"><span class="shop__name">Lazy Store</span><span class="shop__city">Allinges</span><span class="shop__logo"><img src="../images/shop-lazy-store.jpg" alt="Logo Lazy Store" width="150" height="100" loading="lazy"></span></a>
           </div>
           <div class="shops__set" aria-hidden="true">
             <a class="shop" tabindex="-1" href="https://www.barkette.co/" target="_blank" rel="noopener"><span class="shop__name">Dogstronomy</span><span class="shop__city">Lyon</span><span class="shop__logo"><img src="../images/shop-dogstronomy.jpg" alt="Logo Dogstronomy" width="150" height="100" loading="lazy"></span></a>
@@ -216,10 +251,11 @@
             <a class="shop" tabindex="-1" href="https://vetomouv.com/" target="_blank" rel="noopener"><span class="shop__name">VetoMouv</span><span class="shop__city">Toulouse</span><span class="shop__logo"><img src="../images/shop-vetomouv.jpg" alt="Logo VetoMouv" width="150" height="100" loading="lazy"></span></a>
             <a class="shop" tabindex="-1" href="https://toilettagerdv.com/animophelie74_web/fr/index.awp" target="_blank" rel="noopener"><span class="shop__name">Animophélie</span><span class="shop__city">Saint-Cergues</span><span class="shop__logo"><img src="../images/shop-animophelie.jpg" alt="Logo Animophélie" width="150" height="100" loading="lazy"></span></a>
             <a class="shop" tabindex="-1" href="https://www.patachiens.fr/" target="_blank" rel="noopener"><span class="shop__name">Pat' à Chiens</span><span class="shop__city">Messery</span><span class="shop__logo"><img src="../images/shop-pat-a-chiens.jpg" alt="Logo Pat' à Chiens" width="150" height="100" loading="lazy"></span></a>
+            <a class="shop" tabindex="-1" href="https://www.lazystore.fr/" target="_blank" rel="noopener"><span class="shop__name">Lazy Store</span><span class="shop__city">Allinges</span><span class="shop__logo"><img src="../images/shop-lazy-store.jpg" alt="Logo Lazy Store" width="150" height="100" loading="lazy"></span></a>
           </div>
         </div>
       </div>
-      <p style="margin:0;font-size:15px">Les stocks sont limités&nbsp;: un petit coup de fil avant de te déplacer, c'est plus sûr&nbsp;! <span class="caption" style="margin-left:6px">Liste mise à jour le 7 décembre 2026.</span></p>
+      <p style="margin:0;font-size:15px">Les stocks sont limités&nbsp;: un petit coup de fil avant de te déplacer, c'est plus sûr&nbsp;! <span class="caption" style="margin-left:6px">Liste mise à jour le 14 décembre 2026.</span></p>
     </div>
   </section>
 

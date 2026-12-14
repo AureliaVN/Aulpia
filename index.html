@@ -38,35 +38,65 @@
         <p>Sur un sentier, j'avais de quoi me ravitailler. Mon chien, non : rien n'existait de pensé pour son effort. Alors j'ai créé ce qui manquait, après deux ans de tests sur le terrain avec mes trois chiennes. Aulpia ne promet pas de miracle : elle accompagne, pour que la pause soit vraiment une pause qui l'aide.</p>
         <div class="actions">
           <a class="btn" href="/la-gourde/">Découvrir la gourde →</a>
-          <a class="btn btn--ghost" href="#vente-privee">Vente privée du 30 novembre</a>
+          <a class="btn btn--ghost" href="#liste">Grande ouverture le 6 février 2027</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tight" id="vente-privee">
+  <style>
+    .temo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;align-items:start}
+    .temo__item{margin:0}
+    .temo__bubble{margin:0;padding:20px 24px;background:var(--miel-tint);border-radius:24px 24px 24px 6px;transform:rotate(-1.2deg)}
+    .temo__item:nth-child(2) .temo__bubble{border-radius:24px 24px 6px 24px;transform:rotate(1deg)}
+    .temo__item:nth-child(3) .temo__bubble{transform:rotate(-.6deg)}
+    .temo__bubble p{margin:0;color:var(--text-primary)}
+    .temo__item figcaption{margin:12px 0 0 18px;font-family:var(--font-accent);font-size:26px;line-height:1.1;color:var(--honey)}
+    .temo__item:nth-child(2) figcaption{text-align:right;margin:12px 18px 0 0}
+    @media (max-width:860px){.temo{grid-template-columns:1fr}}
+  </style>
+  <section class="section section--tight" style="padding-bottom:0">
+    <div class="container reveal">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Témoignages</span>
+        <h2>Ils ont testé la gourde</h2>
+      </div>
+      <div class="temo">
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Championnats régionaux d'Occitanie de canicross&nbsp;: je lui ai donné la moitié 15&nbsp;min avant, l'autre moitié après. Avant, il n'a pas trop voulu la prendre, mais après, il l'a prise de lui-même&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>Mélanie</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;J'avais pris 4 gourdes au marché de Noël pour ma compète. Elle a tenu les 4&nbsp;km sans broncher, c'est qu'elle en avait sous le capot&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>@bob.le.roux</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Je lui ai donné en deux fois, après le pique-nique, pour attaquer la montée finale. J'ai l'impression que ça lui a remis un coup de boost. Je pense que déjà elle aime beaucoup et que ça lui fait du bien.&nbsp;»</p></blockquote>
+          <figcaption>Anne-Laure et Papetee</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="liste">
     <div class="container split reveal">
       <div>
-        <span class="eyebrow">Vente privée · 30 novembre 2026</span>
-        <h2>200 gourdes, pas une de plus</h2>
-        <p class="lead">Avant le lancement officiel en février 2027, j'ouvre une vente privée le 30 novembre, limitée à 200 gourdes. Inscris-toi à la liste pour en profiter.</p>
-        <ul class="checklist">
-          <li>L'accès à la boutique 1&nbsp;h avant tout le monde</li>
-          <li>Un code de 10&nbsp;% de réduction</li>
-        </ul>
+        <h2>Grande ouverture le 6 février 2027</h2>
+        <p class="lead">Le 6 février, la boutique ouvre officiellement, avec du stock en permanence&nbsp;: tu pourras commander quand tu veux.</p>
+        <p>En attendant, rejoins la liste. Tu recevras les actualités d'Aulpia et l'annonce de l'ouverture en temps voulu.</p>
+        <p>160 gourdes parties en 7 jours lors de la vente privée.<br>Merci à toutes celles et tous ceux qui ont fait confiance à Aulpia dès le début&nbsp;!</p>
       </div>
       <div class="card signup">
-        <h3>Je rejoins la liste</h3>
         <form class="signup__form" method="POST" action="https://206670fb.sibforms.com/serve/MUIFAP5kLBgC2VC3ERScK7X2goa3uwfGpA4wh-azuSPffNIs3099fBdD4oe2CMv77NBlyC5MTRSd5sphtj_FAglHMewWIswxWYqvLG4-tHo9gJfDpO82_O4d9pWbvaTH1h0HMr_ZEo3NAzbf_roCOnOFdXqY7rI4WRc0yrTz_yV42OJfjtviiEmzIw2DfzEixUk1MvTIL0jNSkUspA==" target="_blank" data-brevo data-thanks="Merci, tu es bien inscrit à la liste ! À bientôt." data-thanks-class="signup__thanks">
           <label class="signup__label" for="vp-email">Ton e-mail</label>
           <div class="signup__row">
             <input class="signup__input" id="vp-email" type="email" name="EMAIL" autocomplete="email" placeholder="ton-email@exemple.fr" required>
             <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
             <input type="hidden" name="locale" value="fr">
-            <button class="btn" type="submit">Je m'inscris</button>
+            <button class="btn" type="submit">Je rejoins la liste</button>
           </div>
         </form>
-        <p class="caption">Tu peux te désinscrire à tout moment. <a href="/politique-de-confidentialite/">Politique de confidentialité</a></p>
+        <p class="caption">Ton adresse sert uniquement à t'envoyer les actualités d'Aulpia. <a href="/politique-de-confidentialite/">Politique de confidentialité</a></p>
       </div>
     </div>
   </section>
@@ -134,13 +164,16 @@
   <section class="section">
     <div class="container split reveal">
       <div>
-        <span class="eyebrow">Avant la mise en vente</span>
+        <span class="eyebrow">Avant l'ouverture</span>
         <h2>Testée sur le terrain, étape par étape</h2>
-        <p>Deux ans de sorties avec mes chiennes, Foebee, Inna et Suerte. Puis 60 gourdes distribuées au salon de Messery (74), 32 envoyées à des abonnés testeurs pour valider l'appétence de tes poilus, et une étude auprès de 103 propriétaires. Des retours du terrain, de propriétaires de chiens comme toi.<br><br>Cette composition a été validée par une vétérinaire spécialisée en physiologie et nutrition du chien sportif.</p>
+        <p>C'est deux ans de sorties avec mes chiennes pour faire des tests, comprendre leurs besoins à l'effort, et lire des livres et des thèses vétérinaires sur le sujet.</p>
+        <p>Puis est venue la vraie épreuve&nbsp;: faire goûter la gourde à d'autres chiens. Messery (74) d'abord, avec 60 gourdes distribuées, puis Grenoble, Rumilly, Bourgoin-Jallieu et Lyon. Salon après salon, l'appétence a été au rendez-vous.</p>
+        <p>J'ai aussi interrogé 103 propriétaires de chiens comme toi&nbsp;: 70&nbsp;% avaient déjà vu leur chien fatiguer à l'effort.</p>
+        <p>La composition a été relue par une vétérinaire spécialisée en physiologie et nutrition du chien sportif.</p>
         <div class="stats" style="margin-top:36px">
-          <div class="stat"><div class="stat__value">70&nbsp;%</div><p>des propriétaires ont observé des signes de fatigue chez leur chien à l'effort</p></div>
-          <div class="stat"><div class="stat__value">94&nbsp;%</div><p>souhaitent pouvoir acheter Aulpia dès sa commercialisation</p></div>
-          <div class="stat"><div class="stat__value">82&nbsp;%</div><p>estiment que le prix d'Aulpia est juste pour la valeur qu'elle apporte à leur chien</p></div>
+          <div class="stat"><div class="stat__value" style="flex-direction:column;line-height:1">28<span style="font-size:13px;font-weight:700;margin-top:4px">sur 30</span></div><p>chiens ayant mangé la gourde lors d'une demi-journée de dégustation</p></div>
+          <div class="stat"><div class="stat__value">70</div><p>gourdes vendues en une journée au marché de Noël de Lyon</p></div>
+          <div class="stat"><div class="stat__value">160</div><p>gourdes vendues en 7 jours lors de la vente privée</p></div>
         </div>
       </div>
       <div class="photo ratio-4-5" style="max-width:440px;width:100%;justify-self:center">
@@ -175,9 +208,9 @@
     <div class="icon-watermark" aria-hidden="true"></div>
     <div class="narrow center reveal" style="position:relative">
       <h2>Prêt·e à donner à ton chien la pause qu'il mérite&nbsp;?</h2>
-      <p class="lead">La gourde Aulpia est disponible sur la boutique. Une recharge à glisser dans le sac pour chaque sortie.</p>
+      <p class="lead">Rendez-vous le 6 février pour la grande ouverture. Une recharge à glisser dans le sac pour chaque sortie.</p>
       <div class="actions actions--center">
-        <a class="btn" href="https://boutique.aulpia.fr/products/aulpia-recharge-energetique-chien-actif">Commander sur la boutique →</a>
+        <a class="btn" href="#liste">Je rejoins la liste →</a>
       </div>
     </div>
   </section>
