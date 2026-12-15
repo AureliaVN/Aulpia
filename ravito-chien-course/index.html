@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravito chien sur course de canicross et canitrail | Aulpia</title>
+<meta name="description" content="Aulpia installe un ravito pour les chiens à l'arrivée de ta course : dégustation gratuite, eau, code promo −10 % pour tes coureurs. Écris-moi.">
+<link rel="icon" type="image/png" href="../images/icon-a.png">
+<link rel="stylesheet" href="../css/aulpia.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qu'un ravito pour chiens sur une course ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une table installée à l'arrivée, à côté de celle des humains, où les chiens reçoivent une dégustation offerte après l'effort, avec de l'eau à disposition. C'est ce que propose Aulpia, une recharge énergétique pour chien actif, sur les courses de canicross, canitrail, cani-VTT et autres disciplines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien ça coûte à l'organisateur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rien : le ravito est gratuit pour les chiens et pour le club. En échange, je demande de la visibilité : mon logo sur l'affiche, un mot dans le mail aux coureurs et sur tes réseaux, et un mot au micro le jour de la course."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que faut-il prévoir côté organisation ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un emplacement près de la ligne d'arrivée, à côté du ravito des humains. J'apporte mes tables et mon matériel. Dis-moi la date, le lieu et le nombre de coureurs attendus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi donner quelque chose au chien juste après l'effort ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans les 30 minutes qui suivent l'effort, l'organisme cherche activement à reconstituer ses réserves d'énergie. C'est pour ça que le ravito est à l'arrivée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Est-ce risqué de donner à manger à un chien juste après l'effort ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ce n'est pas un repas : c'est une petite dégustation, avec de l'eau à côté. Les croquettes restent pour plus tard, comme le demandent certains road-books de course. De plus, le produit reste liquide, avec beaucoup d'eau : il apporte donc de l'hydratation et ne cause ni retournement d'estomac, ni étouffement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tous les chiens peuvent-ils en profiter ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il y a de petits gobelets pour les petits chiens et de grands gobelets pour les grands. Le propriétaire décide toujours : un chien diabétique, ou avec une pancréatite, une insuffisance rénale ou une maladie en cours ne doit pas en recevoir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Et si tu ne peux pas venir à ma course ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tes coureurs reçoivent quand même un code promo −10 % valable une semaine, et je t'envoie une affiche en numérique ou en papier."
+      }
+    }
+  ]
+}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="../js/aulpia.js" defer></script>
+</head>
+<body data-page="ravito" data-root="../">
+<!--@header-->
+<header class="site-header">
+  <a class="site-header__logo" href="/" aria-label="Aulpia, retour à l'accueil"><img src="../images/logo-terracotta.png" alt="Aulpia" width="92" height="28"></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+    <a href="/" data-nav="accueil">Accueil</a>
+    <a href="/la-gourde/" data-nav="gourde">La gourde</a>
+    <a href="/la-fondatrice/" data-nav="fondatrice">La fondatrice</a>
+    <a href="/la-science-de-leffort/" data-nav="science">La science</a>
+    <a href="/blog/" data-nav="blog">Le blog</a>
+    <a href="https://boutique.aulpia.fr/products/aulpia-recharge-energetique-chien-actif">La boutique</a>
+  </nav>
+</header>
+<!--@/header-->
+<main>
+  <style>
+    .temo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;align-items:start}
+    .temo__item{margin:0}
+    .temo__bubble{margin:0;padding:20px 24px;background:var(--miel-tint);border-radius:24px 24px 24px 6px;transform:rotate(-1.2deg)}
+    .temo__item:nth-child(2) .temo__bubble{border-radius:24px 24px 6px 24px;transform:rotate(1deg)}
+    .temo__item:nth-child(3) .temo__bubble{transform:rotate(-.6deg)}
+    .temo__bubble p{margin:0;color:var(--text-primary)}
+    .temo__item figcaption{margin:12px 0 0 18px;font-family:var(--font-accent);font-size:26px;line-height:1.1;color:var(--honey)}
+    .temo__item:nth-child(2) figcaption{text-align:right;margin:12px 18px 0 0}
+    @media (max-width:860px){.temo{grid-template-columns:1fr}}
+    .rav-hero h1 .accent{margin:8px 0 0;font-size:clamp(40px,6vw,64px);line-height:1.05}
+    .rav-hero .hero-home__text{max-width:520px}
+    .polaroid{position:relative;margin:0;justify-self:center;max-width:460px;width:100%;padding:14px 14px 18px;background:#fff;border-radius:4px;box-shadow:var(--shadow-raised);transform:rotate(2.2deg)}
+    .polaroid::before{content:"";position:absolute;top:-20px;left:50%;width:140px;height:43px;margin-left:-70px;background:url('../images/deco-scotch.png') center/contain no-repeat;filter:drop-shadow(0 1px 2px rgba(32,28,4,.25));transform:rotate(-3deg)}
+    .polaroid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+    .polaroid figcaption{margin-top:14px;font-family:var(--font-accent);font-size:28px;line-height:1;text-align:center;color:var(--honey)}
+    .polaroid-stack{position:relative;justify-self:center;max-width:470px;width:100%;padding-bottom:96px}
+    .polaroid-stack .polaroid{max-width:none}
+    .polaroid-stack .polaroid figcaption{text-align:left;padding-left:6px}
+    .polaroid--b{position:absolute;right:-18px;bottom:0;width:54%;padding:10px 10px 12px;transform:rotate(-5deg)}
+    .polaroid--b::before{top:-16px;width:96px;height:30px;margin-left:-48px}
+    .polaroid--b img{aspect-ratio:1080/920}
+    .polaroid--a img{aspect-ratio:1080/990}
+    .polaroid--banc{max-width:340px;transform:rotate(-2deg)}
+    .polaroid--banc img{aspect-ratio:708/884}
+    .rav-band{height:clamp(220px,32vw,420px);background:url('../images/ravito-bandeau.jpg') center/cover no-repeat}
+    @media (max-width:860px){.polaroid--b{right:-8px}}
+    .idea{border-left:4px solid var(--honey);padding-left:18px}
+    .rav .card__number{font-family:var(--font-accent);font-weight:400;font-size:52px!important}
+    .rav .card{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){.rav .card:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:var(--shadow-raised)}}
+    .rav-retour{overflow-x:clip}
+    .rav-retour .callout{position:relative;overflow:visible}
+    .sticker{position:absolute;background:#fff;box-shadow:0 6px 18px rgba(32,28,4,.22)}
+    .sticker--logo{top:-30px;right:-22px;width:150px;padding:12px 16px;border-radius:16px;transform:rotate(7deg)}
+    .sticker--a{bottom:-26px;left:-18px;width:96px;padding:0;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(0 3px 5px rgba(32,28,4,.3));transform:rotate(-8deg)}
+    .sticker img{display:block;width:100%;height:auto}
+    @media (max-width:600px){.sticker--logo{width:120px;right:-8px}.sticker--a{width:76px;left:-8px}}
+  </style>
+
+  <section class="hero-home hero-home--right hero-home--pros rav-hero">
+    <div class="hero-home__bg" data-parallax style="background-image:url('../images/ravito-hero.jpg');background-position:center 55%;left:0" role="img" aria-label="Un border collie bondit pour attraper un frisbee dans un champ doré"></div>
+    <div class="hero-home__shade"></div>
+    <div class="hero-home__inner on-dark">
+      <div class="hero-home__text">
+        <span class="eyebrow">Clubs et courses</span>
+        <h1>Ravito pour chiens sur les courses&nbsp;:<span class="accent">et si le chien avait le sien&nbsp;?</span></h1>
+        <p class="lead">À l'arrivée de ta course (canicross, canitrail, cani-VTT et autres), je viens installer un ravito pour les chiens&nbsp;: une table à côté de celle des humains, des gobelets à leur taille, et un code promo −10&nbsp;% pour tes coureurs.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:hello@aulpia.fr?subject=Proposition%20de%20ravito%20Aulpia">Proposer un ravito →</a>
+          <a class="link-arrow" href="/la-gourde/" style="color:var(--white)">Découvrir la gourde →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split reveal">
+      <div>
+        <span class="eyebrow">Pourquoi ce ravito</span>
+        <h2>Le chien tracte, l'humain mange</h2>
+        <p>J'ai fait quelques courses avec Suerte, ma chienne, et j'ai souvent fini bonne dernière (assumée&nbsp;!). Mais à chaque ligne d'arrivée, c'était pareil&nbsp;: un stand pour moi, avec de quoi grignoter, et pour elle, de l'eau.</p>
+        <p>Pourtant, c'est elle qui m'avait tractée. Parfois, elle avait fait plus d'efforts que moi.</p>
+        <p>Certains lui glissent un bout de banane ou de Tuc (pas de chocolat, bien sûr&nbsp;!), mais rien n'est pensé pour lui. Or dans les 30 minutes qui suivent l'effort, le corps du chien cherche activement à reconstituer ses réserves d'énergie.</p>
+        <p class="strong-lead idea">Alors voilà l'idée&nbsp;: une table pour les chiens, à côté de celle des humains. Eux aussi y ont droit.</p>
+      </div>
+      <div class="polaroid-stack">
+        <figure class="polaroid polaroid--a">
+          <img src="../images/ravito-course-1.jpg" alt="Aurélia court en canicross, tractée par Suerte, dans les montagnes" loading="lazy">
+          <figcaption>Suerte et moi</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--b">
+          <img src="../images/ravito-course-2.jpg" alt="Aurélia et Suerte arrivent en courant, les montagnes derrière elles" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--miel rav">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Concrètement</span>
+        <h2>Un ravito pour les chiens, comment ça se passe&nbsp;?</h2>
+      </div>
+      <div class="grid-2 reveal">
+        <article class="card card--line"><div class="card__body"><span class="card__number" style="font-size:40px">01</span><h3>À la ligne d'arrivée</h3><p>Une table à côté de celle des humains, tenue par moi. Les chiens y ont droit à une dégustation gratuite.</p></div></article>
+        <article class="card card--line"><div class="card__body"><span class="card__number" style="font-size:40px">02</span><h3>À la taille de chaque chien</h3><p>De petits gobelets pour les petits chiens, de grands gobelets pour les grands. Et de l'eau à volonté juste à côté.</p></div></article>
+        <article class="card card--line"><div class="card__body"><span class="card__number" style="font-size:40px">03</span><h3>Pour repartir avec</h3><p>Les gourdes Aulpia sont en vente sur place, pour ceux qui veulent en glisser une dans le sac à la prochaine sortie.</p></div></article>
+        <article class="card card--line"><div class="card__body"><span class="card__number" style="font-size:40px">04</span><h3>Un code pour tes coureurs</h3><p>−10&nbsp;% pendant une semaine, dès le lendemain de la course, pour tous les coureurs.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:0">
+    <div class="container split reveal">
+      <div>
+        <h2>Je ne peux pas être partout (même si j'aimerais&nbsp;!)</h2>
+        <p class="lead">Si je ne peux pas me déplacer, tes coureurs gardent le code −10&nbsp;% pendant une semaine, et je t'envoie une affiche pour ton événement, en numérique ou en papier.</p>
+      </div>
+      <figure class="polaroid polaroid--banc">
+        <img src="../images/ravito-banc.jpg" alt="Un banc vide face aux montagnes" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Témoignages</span>
+        <h2>Ils ont testé la gourde</h2>
+      </div>
+      <div class="temo reveal">
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Championnats régionaux d'Occitanie de canicross&nbsp;: je lui ai donné la moitié 15&nbsp;min avant, l'autre moitié après. Avant, il n'a pas trop voulu la prendre, mais après, il l'a prise de lui-même&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>Mélanie</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;J'avais pris 4 gourdes au marché de Noël pour ma compète. Elle a tenu les 4&nbsp;km sans broncher, c'est qu'elle en avait sous le capot&nbsp;!&nbsp;»</p></blockquote>
+          <figcaption>@bob.le.roux</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>«&nbsp;Je lui ai donné en deux fois, après le pique-nique, pour attaquer la montée finale. J'ai l'impression que ça lui a remis un coup de boost. Je pense que déjà elle aime beaucoup et que ça lui fait du bien.&nbsp;»</p></blockquote>
+          <figcaption>Anne-Laure et Papetee</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--miel rav-retour">
+    <div class="callout reveal" style="max-width:720px;margin:0 auto">
+      <h2>Ce que je te demande en retour</h2>
+      <p>Un peu de visibilité&nbsp;: mon logo sur l'affiche de la course, un mot dans le mail envoyé aux coureurs et sur tes réseaux, et un mot au micro le jour de la course. Le reste, on en parle ensemble, course par course.</p>
+      <span class="sticker sticker--logo" aria-hidden="true"><img src="../images/logo-terracotta.png" alt=""></span>
+      <span class="sticker sticker--a" aria-hidden="true"><img src="../images/deco-timbre-a.webp" alt=""></span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reveal" style="max-width:840px">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions fréquentes sur le ravito pour chiens</h2>
+      </div>
+      <div class="faq">
+        <details name="faq-rav"><summary>Qu'est-ce qu'un ravito pour chiens sur une course&nbsp;?</summary><p>Une table installée à l'arrivée, à côté de celle des humains, où les chiens reçoivent une dégustation offerte après l'effort, avec de l'eau à disposition. C'est ce que propose Aulpia, une recharge énergétique pour chien actif, sur les courses de canicross, canitrail, cani-VTT et autres disciplines.</p></details>
+        <details name="faq-rav"><summary>Combien ça coûte à l'organisateur&nbsp;?</summary><p>Rien&nbsp;: le ravito est gratuit pour les chiens et pour le club. En échange, je demande de la visibilité&nbsp;: mon logo sur l'affiche, un mot dans le mail aux coureurs et sur tes réseaux, et un mot au micro le jour de la course.</p></details>
+        <details name="faq-rav"><summary>Que faut-il prévoir côté organisation&nbsp;?</summary><p>Un emplacement près de la ligne d'arrivée, à côté du ravito des humains. J'apporte mes tables et mon matériel. Dis-moi la date, le lieu et le nombre de coureurs attendus.</p></details>
+        <details name="faq-rav"><summary>Pourquoi donner quelque chose au chien juste après l'effort&nbsp;?</summary><p>Dans les 30 minutes qui suivent l'effort, l'organisme cherche activement à reconstituer ses réserves d'énergie. C'est pour ça que le ravito est à l'arrivée.</p></details>
+        <details name="faq-rav"><summary>Est-ce risqué de donner à manger à un chien juste après l'effort&nbsp;?</summary><p>Ce n'est pas un repas&nbsp;: c'est une petite dégustation, avec de l'eau à côté. Les croquettes restent pour plus tard, comme le demandent certains road-books de course. De plus, le produit reste liquide, avec beaucoup d'eau&nbsp;: il apporte donc de l'hydratation et ne cause ni retournement d'estomac, ni étouffement.</p></details>
+        <details name="faq-rav"><summary>Tous les chiens peuvent-ils en profiter&nbsp;?</summary><p>Il y a de petits gobelets pour les petits chiens et de grands gobelets pour les grands. Le propriétaire décide toujours&nbsp;: un chien diabétique, ou avec une pancréatite, une insuffisance rénale ou une maladie en cours ne doit pas en recevoir.</p></details>
+        <details name="faq-rav"><summary>Et si tu ne peux pas venir à ma course&nbsp;?</summary><p>Tes coureurs reçoivent quand même un code promo −10&nbsp;% valable une semaine, et je t'envoie une affiche en numérique ou en papier.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="rav-band" role="img" aria-label="Un homme et son chien descendent une prairie dorée au soleil"></div>
+
+  <section class="section" id="contact-ravito" style="background:var(--beige)">
+    <div class="narrow center reveal">
+      <h2>On en parle&nbsp;?</h2>
+      <p class="lead">Écris-moi à <a href="mailto:hello@aulpia.fr?subject=Proposition%20de%20ravito%20Aulpia" style="color:var(--accent-primary);font-weight:700">hello@aulpia.fr</a> avec le nom de ta course, la date et le nombre de coureurs attendus. Je lis chaque e-mail qui arrive.</p>
+      <div class="actions actions--center">
+        <a class="btn" href="mailto:hello@aulpia.fr?subject=Proposition%20de%20ravito%20Aulpia">Proposer un ravito →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<!--@footer-->
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div class="site-footer__brand">
+      <img class="site-footer__logo" src="../images/logo-beige.png" alt="Aulpia — L'instant d'après…" width="98" height="30">
+      <p class="site-footer__tagline">L'instant d'après…</p>
+      <p>Aulpia · Haute-Savoie, France<br><a class="site-footer__mail" href="mailto:hello@aulpia.fr">hello@aulpia.fr</a></p>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Navigation</h2>
+      <div class="site-footer__links site-footer__links--2col">
+        <a href="/">Accueil</a>
+        <a href="/la-gourde/">La gourde</a>
+        <a href="/la-fondatrice/">La fondatrice</a>
+        <a href="/la-science-de-leffort/">La science de l'effort</a>
+        <a href="/blog/">Le blog</a>
+        <a href="https://boutique.aulpia.fr/products/aulpia-recharge-energetique-chien-actif">La boutique</a>
+        <a href="/professionnels/">Devenir revendeur</a>
+        <a href="/ravito-chien-course/">Propose un ravito</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Informations légales</h2>
+      <div class="site-footer__links">
+        <a href="/mentions-legales/">Mentions légales</a>
+        <a href="/politique-de-confidentialite/">Politique de confidentialité (RGPD)</a>
+        <a href="/cgv/">CGV</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Newsletter</h2>
+      <p>Les nouveautés Aulpia et le lancement, sans spam.</p>
+      <form method="POST" action="https://206670fb.sibforms.com/serve/MUIFAP5kLBgC2VC3ERScK7X2goa3uwfGpA4wh-azuSPffNIs3099fBdD4oe2CMv77NBlyC5MTRSd5sphtj_FAglHMewWIswxWYqvLG4-tHo9gJfDpO82_O4d9pWbvaTH1h0HMr_ZEo3NAzbf_roCOnOFdXqY7rI4WRc0yrTz_yV42OJfjtviiEmzIw2DfzEixUk1MvTIL0jNSkUspA==" target="_blank" data-brevo>
+        <label class="sr-only" for="newsletter-email">Ton e-mail</label>
+        <input class="site-footer__input" id="newsletter-email" type="email" name="EMAIL" autocomplete="email" placeholder="ton-email@exemple.fr" required>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <input type="hidden" name="locale" value="fr">
+        <button class="site-footer__btn" type="submit">Je m'inscris</button>
+      </form>
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <span>© 2026 Aulpia — La recharge énergétique du chien actif. www.aulpia.fr</span>
+    <span>Photos : majoritairement Fanny Blanc Photographie</span>
+    <span>Aulpia® est une marque déposée.</span>
+    <div class="site-footer__bottom-links">
+      <a href="https://www.instagram.com/aulpia.nutrition/" target="_blank" rel="noopener">Instagram</a>
+      <a class="site-footer__cta" href="/professionnels/">Tu es une boutique&nbsp;? Devenir revendeur →</a>
+      <a class="site-footer__cta" href="/ravito-chien-course/">Tu organises une course&nbsp;? Propose un ravito →</a>
+    </div>
+  </div>
+</footer>
+<!--@/footer-->
+</body>
+</html>
