@@ -139,7 +139,7 @@
       </div>
       <div class="compo-row">
         <div class="card ingredient">
-          <div><strong>Purée de pommes</strong><span class="ingredient__origin">Origine France</span></div>
+          <div><strong>Purée de pommes</strong><span class="ingredient__origin">Entreprise française, origine France</span></div>
           <p class="ingredient__role">La base de la recette : de l'eau et des sucres naturels, pour hydrater et recharger.</p>
         </div>
         <div class="card ingredient">
@@ -151,7 +151,7 @@
           <p class="ingredient__role">Surtout pour l'appétence : un goût que le chien apprécie, et un petit apport de glucides en plus.</p>
         </div>
         <div class="card ingredient">
-          <div><strong>Sel de Guérande</strong><span class="ingredient__origin">Entreprise française</span></div>
+          <div><strong>Sel de Guérande</strong><span class="ingredient__origin">Entreprise française, origine France</span></div>
           <p class="ingredient__role">Une pointe de sodium, qui accompagne l'absorption du glucose.</p>
         </div>
       </div>
@@ -176,17 +176,21 @@
           <div class="stat"><div class="stat__value">160</div><p>gourdes vendues en 7 jours lors de la vente privée</p></div>
         </div>
       </div>
-      <div class="photo ratio-4-5" style="max-width:440px;width:100%;justify-self:center">
-        <img src="images/accueil-canicross.jpg" alt="Chien actif en pleine sortie canicross avec sa recharge énergétique Aulpia" style="object-position:center 60%" loading="lazy">
-      </div>
+      <figure class="pola" style="--r:2deg;max-width:440px;width:100%;justify-self:center">
+        <div class="photo ratio-4-5">
+          <img src="images/accueil-canicross.jpg" alt="Chien actif en pleine sortie canicross avec sa recharge énergétique Aulpia" style="object-position:center 60%" loading="lazy">
+        </div>
+      </figure>
     </div>
   </section>
 
   <section class="section section--miel">
     <div class="container split reveal">
-      <div class="photo ratio-3-4">
-        <img src="images/accueil-petit-bout.jpg" alt="Aurélia tient une gourde Aulpia devant les montagnes, dans un pré aux couleurs d'automne" style="object-position:52% center" loading="lazy">
-      </div>
+      <figure class="pola pola--timbre" style="--r:-2deg;max-width:440px;width:100%;justify-self:center">
+        <div class="photo ratio-3-4">
+          <img src="images/accueil-petit-bout.jpg" alt="Aurélia tient une gourde Aulpia devant les montagnes, dans un pré aux couleurs d'automne" style="object-position:52% center" loading="lazy">
+        </div>
+      </figure>
       <div>
         <span class="eyebrow">Aurélia – La fondatrice</span>
         <h2>Un petit bout de chez moi dans chaque gourde</h2>
@@ -200,6 +204,27 @@
         <div class="actions">
           <a class="btn" href="/la-fondatrice/">En savoir plus sur mon parcours →</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--photo" style="padding:56px 0;background-image:linear-gradient(rgba(249,248,245,0.55),rgba(249,248,245,0.55)),url('images/ravito-hero.jpg');background-position:center 40%">
+    <div class="container reveal">
+      <div class="section-head section-head--center" style="margin-bottom:28px">
+        <span class="eyebrow">Pour les pros</span>
+        <h2>Boutiques, clubs et organisateurs de courses</h2>
+      </div>
+      <div class="grid-2" style="max-width:800px;margin:0 auto;gap:20px">
+        <div class="card"><div class="card__body" style="padding:22px 26px">
+          <h3 style="font-size:20px;margin:0 0 6px">Tu tiens une boutique&nbsp;?</h3>
+          <p style="font-size:15px;margin:0 0 12px">Propose la gourde à tes clients&nbsp;: minimum 10 gourdes, sans exclusivité.</p>
+          <div class="actions"><a class="btn" href="/professionnels/">Devenir revendeur →</a></div>
+        </div></div>
+        <div class="card"><div class="card__body" style="padding:22px 26px">
+          <h3 style="font-size:20px;margin:0 0 6px">Tu organises une course&nbsp;?</h3>
+          <p style="font-size:15px;margin:0 0 12px">Je viens installer un ravito gratuit pour les chiens à l'arrivée, avec un code promo −10&nbsp;% pour tes coureurs.</p>
+          <div class="actions"><a class="btn" href="/ravito-chien-course/">Proposer un ravito →</a></div>
+        </div></div>
       </div>
     </div>
   </section>
@@ -234,6 +259,7 @@
         <a href="/blog/">Le blog</a>
         <a href="https://boutique.aulpia.fr/products/aulpia-recharge-energetique-chien-actif">La boutique</a>
         <a href="/professionnels/">Devenir revendeur</a>
+        <a href="/ravito-chien-course/">Propose un ravito</a>
         <a href="/contact/">Contact</a>
       </div>
     </div>
@@ -259,11 +285,12 @@
   </div>
   <div class="site-footer__bottom">
     <span>© 2026 Aulpia — La recharge énergétique du chien actif. www.aulpia.fr</span>
-    <span>Photos d'Aurélia et de ses chiennes : Fanny Blanc Photographie</span>
+    <span>Photos : majoritairement Fanny Blanc Photographie</span>
     <span>Aulpia® est une marque déposée.</span>
     <div class="site-footer__bottom-links">
       <a href="https://www.instagram.com/aulpia.nutrition/" target="_blank" rel="noopener">Instagram</a>
-      <a href="/professionnels/">Tu es une boutique&nbsp;? Devenir revendeur →</a>
+      <a class="site-footer__cta" href="/professionnels/">Tu es une boutique&nbsp;? Devenir revendeur →</a>
+      <a class="site-footer__cta" href="/ravito-chien-course/">Tu organises une course&nbsp;? Propose un ravito →</a>
     </div>
   </div>
 </footer>

@@ -42,8 +42,8 @@
   <section class="section">
     <div class="container split reveal" style="grid-template-columns:0.85fr 1fr">
       <div class="grid-2" style="gap:16px;grid-template-columns:1fr 1fr">
-        <div class="photo ratio-3-4"><img src="../images/fondatrice-metier-1.jpg" alt="Aurélia, ASV formée en nutrition animale, avec un chaton en consultation" style="object-position:center 20%" loading="lazy"></div>
-        <div class="photo ratio-3-4" style="margin-top:32px"><img src="../images/fondatrice-metier-2.jpg" alt="Aurélia, ASV formée en nutrition animale, avec un chat lors d'une consultation" style="object-position:center 30%" loading="lazy"></div>
+        <figure class="pola pola--sm" style="--r:-2deg"><div class="photo ratio-3-4"><img src="../images/fondatrice-metier-1.jpg" alt="Aurélia, ASV formée en nutrition animale, avec un chaton en consultation" style="object-position:center 20%" loading="lazy"></div></figure>
+        <figure class="pola pola--sm" style="--r:1.8deg;margin-top:32px"><div class="photo ratio-3-4"><img src="../images/fondatrice-metier-2.jpg" alt="Aurélia, ASV formée en nutrition animale, avec un chat lors d'une consultation" style="object-position:center 30%" loading="lazy"></div></figure>
       </div>
       <div>
         <span class="eyebrow">Mon métier</span>
@@ -54,6 +54,10 @@
     </div>
   </section>
 
+  <style>
+    .team .card{position:relative;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){.team .card:hover{transform:scale(1.06);box-shadow:var(--shadow-raised);z-index:1}}
+  </style>
   <section class="section section--olive on-dark">
     <div class="container">
       <div class="section-head reveal">
@@ -61,14 +65,14 @@
         <h2>Foebee, Suerte et Inna</h2>
         <p class="lead">Trois chiens, trois profils, trois raisons de tester Aulpia sur le terrain, pour eux, pas seulement sur le papier.</p>
       </div>
-      <div class="grid-3 reveal">
+      <div class="grid-3 team reveal">
         <article class="card">
           <img class="card__img" src="../images/foebee.jpg" alt="Foebee, Jack Russell de 16 ans" loading="lazy">
           <div class="card__body"><span class="eyebrow">Jack Russell · 16 ans</span><h3>Foebee</h3><p>Vétéran du trail, elle a vu passer bien des sorties avant même qu'Aulpia existe.</p></div>
         </article>
         <article class="card">
           <img class="card__img" src="../images/inna.jpg" alt="Inna, chienne croisée de 13 ans" loading="lazy">
-          <div class="card__body"><span class="eyebrow">Croisée · 13 ans</span><h3>Inna</h3><p>Randonneuse modérée, elle illustre l'usage au-delà de la compétition : la marche active, la balade qui dure.</p></div>
+          <div class="card__body"><span class="eyebrow">Croisée · 13 ans</span><h3>Inna</h3><p>Randonneuse aguerrie, elle illustre l'usage au-delà de la compétition : la marche active, la balade qui dure.</p></div>
         </article>
         <article class="card">
           <img class="card__img" src="../images/suerte.jpg" alt="Suerte, Springer Spaniel de 2 ans" loading="lazy">
@@ -91,7 +95,7 @@
   </section>
 
   <section class="section">
-    <div class="callout reveal" style="max-width:720px;margin:0 auto">
+    <div class="callout callout--taped reveal" style="max-width:720px;margin:0 auto">
       <span class="eyebrow">Rigueur</span>
       <h2>Une formule pensée, pas improvisée</h2>
       <p>La composition d'Aulpia n'est pas le fruit d'une intuition seule. Elle a été validée par une vétérinaire spécialisée en physiologie et nutrition du chien sportif, dans une logique de cohérence physiologique documentée plutôt que de promesse marketing.</p>
@@ -133,6 +137,7 @@
         <a href="/blog/">Le blog</a>
         <a href="https://boutique.aulpia.fr/products/aulpia-recharge-energetique-chien-actif">La boutique</a>
         <a href="/professionnels/">Devenir revendeur</a>
+        <a href="/ravito-chien-course/">Propose un ravito</a>
         <a href="/contact/">Contact</a>
       </div>
     </div>
@@ -158,11 +163,12 @@
   </div>
   <div class="site-footer__bottom">
     <span>© 2026 Aulpia — La recharge énergétique du chien actif. www.aulpia.fr</span>
-    <span>Photos d'Aurélia et de ses chiennes : Fanny Blanc Photographie</span>
+    <span>Photos : majoritairement Fanny Blanc Photographie</span>
     <span>Aulpia® est une marque déposée.</span>
     <div class="site-footer__bottom-links">
       <a href="https://www.instagram.com/aulpia.nutrition/" target="_blank" rel="noopener">Instagram</a>
-      <a href="/professionnels/">Tu es une boutique&nbsp;? Devenir revendeur →</a>
+      <a class="site-footer__cta" href="/professionnels/">Tu es une boutique&nbsp;? Devenir revendeur →</a>
+      <a class="site-footer__cta" href="/ravito-chien-course/">Tu organises une course&nbsp;? Propose un ravito →</a>
     </div>
   </div>
 </footer>
