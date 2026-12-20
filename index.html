@@ -45,11 +45,13 @@
   </section>
 
   <style>
-    .temo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;align-items:start}
+    .temo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;align-items:start;max-width:960px;margin:0 auto}
     .temo__item{margin:0}
     .temo__bubble{margin:0;padding:20px 24px;background:var(--miel-tint);border-radius:24px 24px 24px 6px;transform:rotate(-1.2deg)}
     .temo__item:nth-child(2) .temo__bubble{border-radius:24px 24px 6px 24px;transform:rotate(1deg)}
     .temo__item:nth-child(3) .temo__bubble{transform:rotate(-.6deg)}
+    .temo__item:nth-child(4) .temo__bubble{border-radius:24px 24px 6px 24px;transform:rotate(.8deg)}
+    .temo__item:nth-child(4) figcaption{text-align:right;margin:12px 18px 0 0}
     .temo__bubble p{margin:0;color:var(--text-primary)}
     .temo__item figcaption{margin:12px 0 0 18px;font-family:var(--font-accent);font-size:26px;line-height:1.1;color:var(--honey)}
     .temo__item:nth-child(2) figcaption{text-align:right;margin:12px 18px 0 0}
@@ -73,6 +75,10 @@
         <figure class="temo__item">
           <blockquote class="temo__bubble"><p>«&nbsp;Je lui ai donné en deux fois, après le pique-nique, pour attaquer la montée finale. J'ai l'impression que ça lui a remis un coup de boost. Je pense que déjà elle aime beaucoup et que ça lui fait du bien.&nbsp;»</p></blockquote>
           <figcaption>Anne-Laure et Papetee</figcaption>
+        </figure>
+        <figure class="temo__item">
+          <blockquote class="temo__bubble"><p>« Je lui ai donné la gourde au 8ᵉ km d'un trail de 15 km : elle avait plus d'énergie et, même après, elle a voulu me suivre avec les chevaux ! Avant un tour de cani-VTT, elle n'a pas eu son petit coup de mou, elle est restée fofolle jusqu'à la fin. »</p></blockquote>
+          <figcaption>Anaïs et Pêche</figcaption>
         </figure>
       </div>
     </div>
