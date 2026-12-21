@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les liens d'Aulpia · Recharge énergétique pour chien actif</title>
+<meta name="description" content="Les liens d'Aulpia : la liste d'ouverture du 6 février 2027, la gourde et le blog.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="../images/icon-a.png">
+<link rel="stylesheet" href="../css/aulpia.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../js/aulpia.js" defer></script>
+<style>
+  .liens{max-width:480px;margin:0 auto;padding:0 20px 40px}
+  .liens__hero{position:relative;margin:0 -20px;height:230px;background:url('../images/gourde-hero.jpg') center 35%/cover no-repeat;border-radius:0 0 28px 28px;overflow:hidden}
+  .liens__hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,28,4,.05) 30%,rgba(32,28,4,.55) 100%)}
+  .liens__logo{position:absolute;z-index:1;left:50%;bottom:22px;transform:translateX(-50%);height:46px;width:auto}
+  .liens__intro{text-align:center;padding:22px 4px 6px}
+  .liens__intro .accent{font-size:36px;margin:0 0 6px}
+  .liens__intro p{font-size:16px;margin:0 auto;max-width:380px}
+
+  .liens__vedette{margin:22px 0 0;padding:22px 20px 20px;background:var(--olive);border-radius:var(--radius-l);color:var(--cream-warm);text-align:center;box-shadow:var(--shadow-raised)}
+  .liens__vedette .eyebrow{color:var(--honey);margin:0 0 6px}
+  .liens__vedette h1{font-size:28px;line-height:1.15;color:var(--cream-warm);margin:0 0 8px}
+  .liens__vedette p{color:var(--cream-warm);font-size:15px;margin:0 0 14px}
+  .liens__vedette .signup__row{flex-direction:column}
+  .liens__vedette .signup__input{flex:none;border-color:transparent}
+  .liens__vedette .btn{width:100%;font-size:17px}
+  .liens__vedette .signup__thanks{text-align:center}
+  .liens__vedette .caption{font-size:12px;margin:12px 0 0;color:var(--cream-warm);opacity:.85}
+  .liens__vedette .caption a{color:var(--honey);text-decoration:underline}
+
+  .liens__liste{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .lien{display:flex;align-items:center;gap:14px;padding:10px 18px 10px 10px;background:var(--white);border-radius:var(--radius-pill);box-shadow:var(--shadow-card);color:var(--text-primary);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+  .lien:hover{color:var(--text-primary);transform:translateY(-2px);box-shadow:var(--shadow-raised)}
+  .lien img{flex:0 0 auto;width:52px;height:52px;border-radius:50%;object-fit:cover}
+  .lien__txt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+  .lien__txt strong{font-weight:700;font-size:16px}
+  .lien__txt span{font-size:13px;opacity:.75}
+  .lien__fleche{flex:0 0 auto;color:var(--accent-primary);font-weight:700;font-size:18px}
+  .lien--boutique{background:var(--terracotta);color:var(--white)}
+  .lien--boutique:hover{color:var(--white);background:var(--terracotta-600)}
+  .lien--boutique .lien__fleche{color:var(--white)}
+
+  .liens__pied{margin:30px 0 0;text-align:center;font-size:13px}
+  .liens__pied .site-footer__tagline{font-family:var(--font-accent);font-size:22px;color:var(--honey);margin:0 0 6px}
+  .liens__pied a{font-weight:700}
+</style>
+</head>
+<body data-page="liens" data-root="../">
+<main class="liens">
+
+  <header class="liens__hero" role="img" aria-label="Springer en randonnée dans la neige">
+    <img class="liens__logo" src="../images/logo-beige.png" alt="Aulpia" width="150" height="46">
+  </header>
+
+  <div class="liens__intro">
+    <p>La recharge énergétique pensée pour ton chien actif, formulée par une ASV formée en nutrition animale, en Haute-Savoie.</p>
+  </div>
+
+  <section class="liens__vedette" id="liste">
+    <span class="eyebrow">Ouverture de la boutique</span>
+    <h1>Le 6 février 2027</h1>
+    <p>Rejoins la liste pour recevoir les actualités d'Aulpia et l'annonce de l'ouverture.</p>
+    <form class="signup__form" method="POST" action="https://206670fb.sibforms.com/serve/MUIFAP5kLBgC2VC3ERScK7X2goa3uwfGpA4wh-azuSPffNIs3099fBdD4oe2CMv77NBlyC5MTRSd5sphtj_FAglHMewWIswxWYqvLG4-tHo9gJfDpO82_O4d9pWbvaTH1h0HMr_ZEo3NAzbf_roCOnOFdXqY7rI4WRc0yrTz_yV42OJfjtviiEmzIw2DfzEixUk1MvTIL0jNSkUspA==" target="_blank" data-brevo data-thanks="Merci, tu es bien inscrit à la liste ! À bientôt." data-thanks-class="signup__thanks">
+      <label class="sr-only" for="liens-email">Ton e-mail</label>
+      <div class="signup__row">
+        <input class="signup__input" id="liens-email" type="email" name="EMAIL" autocomplete="email" placeholder="ton-email@exemple.fr" required>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <input type="hidden" name="locale" value="fr">
+        <button class="btn" type="submit">Je rejoins la liste</button>
+      </div>
+    </form>
+    <p class="caption">Ton adresse sert uniquement à t'envoyer les actualités d'Aulpia. <a href="/politique-de-confidentialite/">Confidentialité</a></p>
+  </section>
+
+  <ul class="liens__liste">
+    <li><a class="lien" href="/la-gourde/">
+      <img src="../images/gourde-hero-banc.jpg" alt="" width="52" height="52">
+      <span class="lien__txt"><strong>Découvrir la gourde</strong><span>Composition, mode d'emploi, précautions</span></span>
+      <span class="lien__fleche" aria-hidden="true">→</span></a></li>
+    <li><a class="lien" href="/blog/">
+      <img src="../images/blog-sac-rando-card.jpg" alt="" width="52" height="52">
+      <span class="lien__txt"><strong>Le blog</strong><span>Sorties, rando et conseils</span></span>
+      <span class="lien__fleche" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <footer class="liens__pied">
+    <p class="site-footer__tagline">À bientôt sur les sentiers</p>
+    <p><a href="mailto:hello@aulpia.fr">hello@aulpia.fr</a> · <a href="/">aulpia.fr</a></p>
+  </footer>
+
+</main>
+</body>
+</html>
